@@ -1,1 +1,1 @@
-Welcome to the alkaline-rain wiki!
+Overall descriptions of how has the project been built, and why it has been so.
